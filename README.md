@@ -14,6 +14,7 @@ A port of the Fabric mod [Mob Numerical Indicator](https://modrinth.com/mod/mob-
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [2.2.0-h1](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/tag/v2.2.0-h1) | [mobnumericalindicator-2.2.0-h1.hmod](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/download/v2.2.0-h1/mobnumericalindicator-2.2.0-h1.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [2.2.0](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/tag/v2.2.0) | [mobnumericalindicator-2.2.0.hmod](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/download/v2.2.0/mobnumericalindicator-2.2.0.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [2.2.0-26.3](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/tag/v2.2.0-26.3) | [mobnumericalindicator-2.2.0-26.3.hmod](https://github.com/ItsTheLemon/horizon-mob-numerical-indicator/releases/download/v2.2.0-26.3/mobnumericalindicator-2.2.0-26.3.hmod) |
 
