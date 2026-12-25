@@ -8,7 +8,7 @@ A port of the Fabric mod [Mob Numerical Indicator](https://modrinth.com/mod/mob-
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![A zombie in armor up close](screenshots/close.jpg)
+![Mobs show their health and armor as numbers](screenshots/health.gif)
 
 ## Download
 
@@ -50,8 +50,8 @@ This mod uses short numbers instead: a heart with the health next to it, and an 
 
 Taken in game with this port, on Minecraft 26.4.1.
 
-![Several mobs at once](screenshots/mobs.jpg)
-*Several mobs at once*
+![Health, armor and the last damage above a mob](screenshots/numbers.jpg)
+*Health, armor and the last damage above a mob*
 
 ![The settings screen](screenshots/config.jpg)
 *The settings screen*
